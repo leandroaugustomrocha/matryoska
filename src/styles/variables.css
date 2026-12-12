@@ -1,0 +1,22 @@
+:root {
+  --cor-fundo: #0b0b0b;
+  --cor-fundo-2: #141210;
+  --cor-ouro: #d4a84b;
+  --cor-ouro-escuro: #b8913f;
+  --cor-ouro-claro: #e8c877;
+  --cor-texto: #ead9b0;
+  --cor-texto-suave: #c9b78f;
+  --cor-linha: rgba(212, 168, 75, 0.35);
+
+  /* Uma só família (a dos slides): títulos em peso leve e caixa alta, corpo em peso regular. */
+  --fonte: 'Josefin Sans', system-ui, sans-serif;
+
+  --espaco-1: 0.5rem;
+  --espaco-2: 1rem;
+  --espaco-3: 1.5rem;
+  --espaco-4: 2.5rem;
+  --espaco-5: 4rem;
+  --largura-max: 68rem;
+  --largura-texto: 40rem;
+  --altura-header: 3.75rem;
+}
