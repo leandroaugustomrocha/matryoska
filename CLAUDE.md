@@ -69,7 +69,7 @@ Baseada nos slides de divulgação dela:
 5. **Jogos e valores:** cards agrupados por categoria (Fast Tarô, Pacotes Básicos, Pacotes Especiais, Jogo Livre, Aconselhamento Espiritual), cada um com nome, descrição, valor e botão que abre o WhatsApp já citando o jogo.
 6. **Como funciona:** os passos do atendimento.
 7. **Agendamento:** CTA final para o WhatsApp (e, quando existir, link para a página do Cal.com).
-8. **Rodapé:** WhatsApp, Instagram (@outro.caminho e @_matryoska), X (@matryoska), frase "Conte comigo, você agora está em casa."
+8. **Rodapé:** WhatsApp, Instagram (@outro.caminho), X (@matryoska), frase "Conte comigo, você agora está em casa."
 
 Mobile first: a maior parte das visitas virá do Instagram e do X pelo celular. Os botões de WhatsApp precisam ser grandes e fáceis de tocar.
 
@@ -136,7 +136,7 @@ Um jogo onde conversaremos sobre suas práticas espirituais, bem como analisarem
   - Botões dos jogos devem usar mensagem pré-preenchida, por exemplo:
     `https://wa.me/5511995297982?text=Ol%C3%A1%2C%20Rachel!%20Quero%20agendar%20a%20Mandala%20%F0%9F%8C%80`
   - Gerar o texto com `encodeURIComponent` a partir do nome do jogo.
-- Instagram: `https://www.instagram.com/outro.caminho/` e `https://www.instagram.com/_matryoska/`
+- Instagram: `https://www.instagram.com/outro.caminho/`
 - X: `https://x.com/matryoska`
 - Página de agendamento (Cal.com): ainda não criada. Deixar uma constante `CAL_URL` em `src/config.ts`; enquanto estiver vazia, os botões levam ao WhatsApp.
 

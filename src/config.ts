@@ -6,7 +6,6 @@ export const CAL_URL = ''
 
 export const INSTAGRAM = [
   { usuario: '@outro.caminho', url: 'https://www.instagram.com/outro.caminho/' },
-  { usuario: '@_matryoska', url: 'https://www.instagram.com/_matryoska/' },
 ]
 export const X_URL = 'https://x.com/matryoska'
 
